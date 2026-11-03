@@ -1,5 +1,5 @@
 // Cambia la versión cuando subas un index.html nuevo, para que el teléfono descargue la actualización.
-const CACHE = 'tcg-coleccion-v1';
+const CACHE = 'tcg-coleccion-v2';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
